@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+*.log
+
+# Admin credentials (keep out of version control)
+# admin/config.php contains hardcoded creds — be aware
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Uploaded images (large binary files)
+# images/*.jpg
+# images/*.png

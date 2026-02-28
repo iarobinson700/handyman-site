@@ -1,0 +1,121 @@
+{
+  "business": {
+    "name": "A Very Handy Man to Know LLC",
+    "dba": "the HandyManBulance",
+    "owner": "Frank Warneka",
+    "phone": "(480) 528-4453",
+    "phone_raw": "4805284453",
+    "address": {
+      "street": "1360 E Lemon St",
+      "city": "Tempe",
+      "state": "AZ",
+      "zip": "85281",
+      "full": "1360 E Lemon St, Tempe, AZ 85281"
+    },
+    "hours_display": "Available 24/7",
+    "years_in_business": 9,
+    "social_media": {
+      "nextdoor": "https://nextdoor.com/pages/a-very-handy-man-to-know-llc-tempe-az/"
+    },
+    "payments": ["Cards", "Cash", "Check"]
+  },
+  "meta": {
+    "title": "24/7 Handyman & General Contractor - Tempe AZ",
+    "description": "Tempe's trusted 24/7 handyman & general contractor. Licensed & insured. From repairs to remodels. Call (480) 528-4453 for free estimate.",
+    "keywords": "handyman Tempe AZ, general contractor Tempe, 24/7 handyman Phoenix, drywall repair, house painting, bathroom remodeling, electrical work, emergency handyman services"
+  },
+  "hero": {
+    "headline": "Your 24/7 Handyman Emergency Response",
+    "subheadline": "From quick fixes to complete remodels, we're Tempe's most trusted handyman and general contractor available around the clock when you need us most.",
+    "cta_primary": "Get Free Estimate",
+    "cta_secondary": "Call Now: (480) 528-4453",
+    "badge": "5-Star Rated on Nextdoor"
+  },
+  "value_props": {
+    "heading": "Why Tempe Homeowners Choose Us",
+    "items": [
+      { "icon": "clock", "title": "24/7 Availability", "description": "Emergency repairs don't wait for business hours \u2014 and neither do we." },
+      { "icon": "license", "title": "Licensed & Insured", "description": "Full protection and peace of mind on every project, big or small." },
+      { "icon": "star", "title": "5-Star Rated", "description": "Perfect rating from satisfied homeowners throughout the Phoenix metro." },
+      { "icon": "price", "title": "Fair & Transparent", "description": "Honest estimates with no surprises \u2014 you'll know exactly what to expect." },
+      { "icon": "home", "title": "One-Stop Shop", "description": "From minor repairs to major remodels \u2014 we handle it all under one roof." }
+    ]
+  },
+  "services": {
+    "heading": "Complete Home Solutions",
+    "subheading": "Whether you need a small repair or a major renovation, we bring contractor-level expertise to every job. Call for your free estimate today.",
+    "items": [
+      { "id": "drywall", "icon": "drywall", "name": "Drywall Repair", "description": "Seamless drywall patching, repair, and finishing for holes, cracks, and water damage." },
+      { "id": "painting", "icon": "paint", "name": "House Painting", "description": "Interior and exterior painting with meticulous prep work and premium paints for a flawless finish." },
+      { "id": "bathroom", "icon": "bathroom", "name": "Bathroom Remodeling", "description": "Complete bathroom renovations from tile and fixtures to full layout redesigns." },
+      { "id": "electrical", "icon": "electrical", "name": "Electrical Work", "description": "Electrical repairs, installations, panel upgrades, and troubleshooting for your home." },
+      { "id": "concrete", "icon": "concrete", "name": "Concrete Repair", "description": "Professional concrete crack repair, resurfacing, and restoration for driveways, patios, and walkways." },
+      { "id": "basement", "icon": "basement", "name": "Basement Remodeling", "description": "Transform your basement into usable living space with professional remodeling services." },
+      { "id": "closet", "icon": "closet", "name": "Closet Repair & Renovation", "description": "Custom closet solutions from simple repairs to full renovations that maximize your storage space." },
+      { "id": "backflow", "icon": "valve", "name": "Backflow Valve Testing & Repair", "description": "Certified backflow prevention testing, repair, and installation to protect your water supply." },
+      { "id": "asbestos", "icon": "shield", "name": "Asbestos Removal", "description": "Safe, certified asbestos identification, containment, and removal services." },
+      { "id": "general", "icon": "tools", "name": "General Handyman Services", "description": "No job too small. From minor repairs to full-scale projects, we handle it all." }
+    ]
+  },
+  "differentiators": {
+    "heading": "More Than Just a Handyman",
+    "subheading": "We combine the convenience of a local handyman with the capabilities of a licensed general contractor \u2014 giving you the best of both worlds.",
+    "features": [
+      "Small repairs",
+      "Licensed & insured",
+      "Large remodels",
+      "24/7 emergency service",
+      "Specialized services",
+      "One point of contact",
+      "Fair, transparent pricing"
+    ],
+    "columns": {
+      "typical_handyman": [true, false, false, false, false, true, false],
+      "general_contractor": [false, true, true, false, true, false, false],
+      "us": [true, true, true, true, true, true, true]
+    }
+  },
+  "process": {
+    "heading": "How It Works",
+    "subheading": "Getting your project done right is simple",
+    "steps": [
+      { "number": 1, "title": "Get Your Free Estimate", "description": "Call or text us at (480) 528-4453 with your project details and we'll provide an honest, no-obligation estimate." },
+      { "number": 2, "title": "We Fix It Right", "description": "Our experienced team arrives on time with the right tools and expertise to complete your project to the highest standards." },
+      { "number": 3, "title": "Relax & Enjoy", "description": "Sit back and enjoy your improved home knowing the job was done right \u2014 we stand behind every project we complete." }
+    ]
+  },
+  "gallery": {
+    "heading": "See Our Quality Work",
+    "subheading": "From small repairs to complete transformations \u2014 here's what over 9 years of experience looks like",
+    "projects": [
+      { "name": "Drywall Repair", "before": "images/drywall-before.jpg", "after": "images/drywall-after.jpg" },
+      { "name": "Bathroom Remodel", "before": "images/bathroom-before.jpg", "after": "images/bathroom-after.jpg" },
+      { "name": "House Painting", "before": "images/painting-before.jpg", "after": "images/painting-after.jpg" }
+    ]
+  },
+  "about": {
+    "heading": "Meet Frank Warneka, Your Trusted Handyman",
+    "paragraphs": [
+      "For nearly a decade, Frank Warneka has been helping Tempe homeowners solve their biggest challenges and tackle their dream projects. What started as a passion for quality craftsmanship has grown into A Very Handy Man to Know LLC \u2014 a business built on trust, reliability, and doing the job right the first time.",
+      "Unlike typical handymen who only handle small repairs, or general contractors who won't touch minor fixes, Frank offers the perfect combination \u2014 contractor-level expertise with handyman convenience. Whether you need a quick drywall patch or a complete bathroom renovation, you get the same attention to detail and professional results.",
+      "Every project, big or small, comes with Frank's personal commitment to quality. We use premium materials, follow best practices, and never consider a job complete until you're completely satisfied. Your home is your biggest investment \u2014 it deserves to be treated that way.",
+      "That's why we created 'the HandyManBulance' \u2014 because home emergencies don't wait for convenient times. Whether it's a burst pipe at midnight or a broken door on Sunday, we're available 24/7 to get your life back to normal as quickly as possible."
+    ]
+  },
+  "service_areas": {
+    "heading": "Serving the Greater Phoenix Metro",
+    "subheading": "Based in Tempe, we proudly serve homeowners throughout Mesa, Scottsdale, Chandler, Gilbert, Phoenix, and surrounding areas.",
+    "cities": ["Tempe", "Mesa", "Scottsdale", "Chandler", "Gilbert", "Phoenix", "Glendale", "Peoria", "Surprise", "Avondale", "And surrounding areas"],
+    "cta": "Don't see your city? Give us a call \u2014 we may still be able to help!"
+  },
+  "cta_banner": {
+    "heading": "Ready to Get Started?",
+    "subheading": "We're available 24/7 for emergencies and offer free estimates on all projects. No job is too big or too small.",
+    "button_text": "Call (480) 528-4453 Now",
+    "secondary_text": "We accept cash, cards, and checks for your convenience"
+  },
+  "footer": {
+    "tagline": "Your 24/7 Handyman & General Contractor in Tempe",
+    "copyright": "A Very Handy Man to Know LLC"
+  }
+}
